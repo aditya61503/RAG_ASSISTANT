@@ -1,0 +1,19 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines. 
+It enables computers to perform tasks such as learning, reasoning, and problem-solving. 
+AI is used in many fields including healthcare, finance, and education.
+
+Machine Learning is a subset of AI that allows systems to learn from data automatically. 
+Instead of being explicitly programmed, models improve through experience. 
+Common algorithms include decision trees, neural networks, and support vector machines.
+
+Natural Language Processing (NLP) allows machines to understand and generate human language. 
+It powers applications like chatbots, translators, and voice assistants. 
+NLP combines linguistics and machine learning to process text and speech.
+
+Deep Learning uses multi-layered neural networks to analyze complex patterns in data. 
+It has revolutionized image recognition, speech synthesis, and language translation. 
+Models like GPT and BERT are built on deep learning architectures.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines search with text generation. 
+It retrieves relevant documents from a knowledge base and passes them to a language model. 
+This improves accuracy and reduces hallucinations in AI-generated responses.
