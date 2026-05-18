@@ -86,18 +86,3 @@ python main.py
 
 - `create_database.py` can be used to pre-index `deeplearning.pdf` into a Chroma store located at `chroma_db`.
 - `.env` is intentionally excluded from version control.
-
-## GitHub push instructions
-
-If you want to publish this project to GitHub:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
-
-Replace `<your-github-repo-url>` with your repository URL.
